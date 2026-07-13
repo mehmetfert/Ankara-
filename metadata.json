@@ -1,0 +1,6 @@
+{
+  "name": "Gedik Damızlık Servisi",
+  "description": "Mobil işçi servisi yoklama, güzergah, meslek yönetimi ve A4 PDF raporlama uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
